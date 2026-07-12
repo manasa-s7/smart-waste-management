@@ -1,22 +1,32 @@
 # Node
+
 node_modules/
 npm-debug.log
 
 # Environment files
+
 .env
 
 # Python
+
 __pycache__/
 *.pyc
 .venv/
 
 # Build files
+
 dist/
 build/
 
 # Firebase
+
 .firebase/
 
 # OS files
+
 .DS_Store
 Thumbs.db
+
+# Firebase credentials
+
+backend/serviceAccountKey.json
